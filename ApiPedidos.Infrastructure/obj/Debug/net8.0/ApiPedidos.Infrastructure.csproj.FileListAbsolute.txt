@@ -1,0 +1,17 @@
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\obj\Debug\net8.0\ApiPedidos.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\obj\Debug\net8.0\ApiPedidos.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\obj\Debug\net8.0\ApiPedidos.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\obj\Debug\net8.0\ApiPedidos.Infrastructure.AssemblyInfo.cs
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\obj\Debug\net8.0\ApiPedidos.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\bin\Debug\net8.0\ApiPedidos.Infrastructure.deps.json
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\bin\Debug\net8.0\ApiPedidos.Infrastructure.runtimeconfig.json
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\bin\Debug\net8.0\ApiPedidos.Infrastructure.dll
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\bin\Debug\net8.0\ApiPedidos.Infrastructure.pdb
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\bin\Debug\net8.0\ApiPedidos.Domain.dll
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\bin\Debug\net8.0\ApiPedidos.Domain.pdb
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\obj\Debug\net8.0\ApiPedid.D98A6FBC.Up2Date
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\obj\Debug\net8.0\ApiPedidos.Infrastructure.dll
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\obj\Debug\net8.0\refint\ApiPedidos.Infrastructure.dll
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\obj\Debug\net8.0\ApiPedidos.Infrastructure.pdb
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\obj\Debug\net8.0\ApiPedidos.Infrastructure.genruntimeconfig.cache
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Infrastructure\obj\Debug\net8.0\ref\ApiPedidos.Infrastructure.dll

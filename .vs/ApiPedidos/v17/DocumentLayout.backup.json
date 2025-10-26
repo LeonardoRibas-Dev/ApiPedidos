@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\v3391\\source\\repos\\ApiPedidos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22505AE3-6A53-13DB-CC80-03AD928AFB20}|ApiPedidos.Tests\\ApiPedidos.Tests.csproj|c:\\users\\v3391\\source\\repos\\apipedidos\\apipedidos.tests\\domain\\itempedidotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22505AE3-6A53-13DB-CC80-03AD928AFB20}|ApiPedidos.Tests\\ApiPedidos.Tests.csproj|solutionrelative:apipedidos.tests\\domain\\itempedidotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22505AE3-6A53-13DB-CC80-03AD928AFB20}|ApiPedidos.Tests\\ApiPedidos.Tests.csproj|c:\\users\\v3391\\source\\repos\\apipedidos\\apipedidos.tests\\domain\\produtotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22505AE3-6A53-13DB-CC80-03AD928AFB20}|ApiPedidos.Tests\\ApiPedidos.Tests.csproj|solutionrelative:apipedidos.tests\\domain\\produtotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22505AE3-6A53-13DB-CC80-03AD928AFB20}|ApiPedidos.Tests\\ApiPedidos.Tests.csproj|c:\\users\\v3391\\source\\repos\\apipedidos\\apipedidos.tests\\domain\\pedidotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22505AE3-6A53-13DB-CC80-03AD928AFB20}|ApiPedidos.Tests\\ApiPedidos.Tests.csproj|solutionrelative:apipedidos.tests\\domain\\pedidotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ItemPedidoTests.cs",
+              "DocumentMoniker": "C:\\Users\\v3391\\source\\repos\\ApiPedidos\\ApiPedidos.Tests\\Domain\\ItemPedidoTests.cs",
+              "RelativeDocumentMoniker": "ApiPedidos.Tests\\Domain\\ItemPedidoTests.cs",
+              "ToolTip": "C:\\Users\\v3391\\source\\repos\\ApiPedidos\\ApiPedidos.Tests\\Domain\\ItemPedidoTests.cs",
+              "RelativeToolTip": "ApiPedidos.Tests\\Domain\\ItemPedidoTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:56:09.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PedidoTests.cs",
+              "DocumentMoniker": "C:\\Users\\v3391\\source\\repos\\ApiPedidos\\ApiPedidos.Tests\\Domain\\PedidoTests.cs",
+              "RelativeDocumentMoniker": "ApiPedidos.Tests\\Domain\\PedidoTests.cs",
+              "ToolTip": "C:\\Users\\v3391\\source\\repos\\ApiPedidos\\ApiPedidos.Tests\\Domain\\PedidoTests.cs",
+              "RelativeToolTip": "ApiPedidos.Tests\\Domain\\PedidoTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:55:39.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProdutoTests.cs",
+              "DocumentMoniker": "C:\\Users\\v3391\\source\\repos\\ApiPedidos\\ApiPedidos.Tests\\Domain\\ProdutoTests.cs",
+              "RelativeDocumentMoniker": "ApiPedidos.Tests\\Domain\\ProdutoTests.cs",
+              "ToolTip": "C:\\Users\\v3391\\source\\repos\\ApiPedidos\\ApiPedidos.Tests\\Domain\\ProdutoTests.cs",
+              "RelativeToolTip": "ApiPedidos.Tests\\Domain\\ProdutoTests.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:46:17.105Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

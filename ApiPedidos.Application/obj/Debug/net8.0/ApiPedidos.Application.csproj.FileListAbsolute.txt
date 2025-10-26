@@ -1,0 +1,15 @@
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\bin\Debug\net8.0\ApiPedidos.Application.deps.json
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\bin\Debug\net8.0\ApiPedidos.Application.dll
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\bin\Debug\net8.0\ApiPedidos.Application.pdb
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\bin\Debug\net8.0\ApiPedidos.Domain.dll
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\bin\Debug\net8.0\ApiPedidos.Domain.pdb
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\obj\Debug\net8.0\ApiPedidos.Application.csproj.AssemblyReference.cache
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\obj\Debug\net8.0\ApiPedidos.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\obj\Debug\net8.0\ApiPedidos.Application.AssemblyInfoInputs.cache
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\obj\Debug\net8.0\ApiPedidos.Application.AssemblyInfo.cs
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\obj\Debug\net8.0\ApiPedidos.Application.csproj.CoreCompileInputs.cache
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\obj\Debug\net8.0\ApiPedid.58F48C8E.Up2Date
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\obj\Debug\net8.0\ApiPedidos.Application.dll
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\obj\Debug\net8.0\refint\ApiPedidos.Application.dll
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\obj\Debug\net8.0\ApiPedidos.Application.pdb
+C:\Users\v3391\source\repos\ApiPedidos\ApiPedidos.Application\obj\Debug\net8.0\ref\ApiPedidos.Application.dll
